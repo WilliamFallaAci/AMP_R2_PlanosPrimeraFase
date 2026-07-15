@@ -1,0 +1,6 @@
+{
+  "Name": "AMP_R2_PlanosPrimeraFase",
+  "ProjectType": "Process",
+  "Description": "Verificar los planos requeridos en SAP, Spyro, Share Point para cargarlos al share point para ser validado por el proveedor.",
+  "MainFile": "Main.xaml"
+}

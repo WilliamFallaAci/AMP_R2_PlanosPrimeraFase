@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Ejec.búsqueda",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "zEI_fH0AukiVHNoGZsFpcQ",
+  "Reference": "1XgP8mWWU0-_fzovflS6pA/zEI_fH0AukiVHNoGZsFpcQ",
+  "ParentRef": "1XgP8mWWU0-_fzovflS6pA/NvAZb2-2CEOSaKYWZqikHQ",
+  "Created": "2026-07-16T03:13:03.4259204Z",
+  "Updated": "2026-07-16T03:13:03.4259204Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

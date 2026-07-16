@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Type sales document into SAP",
+  "Type": "Screen",
+  "Id": "NvAZb2-2CEOSaKYWZqikHQ",
+  "Reference": "1XgP8mWWU0-_fzovflS6pA/NvAZb2-2CEOSaKYWZqikHQ",
+  "ParentRef": "1XgP8mWWU0-_fzovflS6pA/FoLIUJ28ikujrrS46FzcDA",
+  "Created": "2026-07-16T03:13:03.1535Z",
+  "Updated": "2026-07-16T03:13:03.1535Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

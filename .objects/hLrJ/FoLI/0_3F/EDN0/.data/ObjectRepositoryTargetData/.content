@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="j2Gg45ky70eJrxVzmPmEng" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" DesignTimeRectangle="26, 238, 105, 19" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;sap colName='BISMT' id='usr/cntlCONTAINER/shellcont/shell' tableRow='0' colTooltip='Nº antiguo de material' text='#*' /&gt;" Guid="6192f361-a170-4557-9190-4593ea34ebb7" ScopeSelectorArgument="&lt;wnd app='saplogon.exe' cls='SAP_FRONTEND_SESSION' title='Informe Materiales Creados' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="31ff555b7c6a304a78c424c2daa81606.jpg" xmlns="">0fY-QRHSEm0m-urjx4WKdwg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

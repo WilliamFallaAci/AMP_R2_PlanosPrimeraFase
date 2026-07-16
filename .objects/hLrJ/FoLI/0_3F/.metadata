@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Automate SAP material number entry and execut",
+  "Type": "Screen",
+  "Id": "0_3FqWXWrkqsiSxFpVr_4Q",
+  "Reference": "1XgP8mWWU0-_fzovflS6pA/0_3FqWXWrkqsiSxFpVr_4Q",
+  "ParentRef": "1XgP8mWWU0-_fzovflS6pA/FoLIUJ28ikujrrS46FzcDA",
+  "Created": "2026-07-16T03:53:58.0742194Z",
+  "Updated": "2026-07-16T03:53:58.0742194Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
